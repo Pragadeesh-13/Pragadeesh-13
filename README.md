@@ -4,6 +4,8 @@
 
 I build production **agentic AI systems**, **human-in-the-loop workflows**, and **full-stack web platforms** — from multi-agent orchestration and MCP tool integration to real-time SSE streaming interfaces.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://pragadeesh-13.github.io/my-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pragadeesh_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pragadeesh-kumar-dev/)
 [![Email](https://img.shields.io/badge/Email-tpragadeeshkumar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tpragadeeshkumar@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Pragadeesh--13-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pragadeesh-13)
 
@@ -11,18 +13,21 @@ I build production **agentic AI systems**, **human-in-the-loop workflows**, and 
 
 ### Featured Projects
 
-| Project | Overview | Stack |
+| Project | Overview | Links |
 | --- | --- | --- |
-| [**Troy**](https://github.com/Pragadeesh-13/Troy) | AI CRM customer support agent & operator desk integrating **50 MCP tools across 10 categories** with native token/SSE streaming, human-in-the-loop approval checkpoints, and specialist takeover. Reduced turn latency by **31.4%** and improved routing accuracy from **36% to 92%**. | `Python` `LangGraph` `MCP` `FastAPI` `Next.js` `PostgreSQL` |
-| [**Agentic Council**](https://github.com/Pragadeesh-13/Agentic-Council) | Asynchronous multi-agent federal policy deliberation simulator orchestrating **10 AI delegates across 5 debate rounds** with SSE streaming, interactive Leaflet economic maps, and **625 automated tests**. | `Python` `FastAPI` `AsyncIO` `SSE` `Leaflet` |
+| [**Troy**](https://github.com/Pragadeesh-13/Troy) | AI CRM customer support agent & operator desk integrating **50 MCP tools across 10 categories** with native token/SSE streaming, human-in-the-loop approval checkpoints, and specialist takeover. Reduced turn latency by **31.4%** and improved routing accuracy from **36% to 92%**. | [GitHub](https://github.com/Pragadeesh-13/Troy) · [Demo](https://github.com/Pragadeesh-13/Troy/blob/master/docs/media/troy-full-execution.mp4) |
+| [**Agentic Council**](https://github.com/Pragadeesh-13/Agentic-Council) | Asynchronous multi-agent federal policy deliberation simulator orchestrating **10 AI delegates across 5 debate rounds** with SSE streaming, interactive Leaflet economic maps, and **625 automated tests**. | [GitHub](https://github.com/Pragadeesh-13/Agentic-Council) · [Live App](https://agentic-council.onrender.com) · [Demo](https://www.youtube.com/watch?v=eq6kSK9gmZo) |
 
 ---
 
 ### Experience Highlights
 
-- **Software Engineering Intern — Aabonsmit Alloys** *(Jun 2026 – Aug 2026)*: Modernized a B2B platform serving 1,000+ monthly users and engineered *Atlas* for AI-driven industrial workflows with dynamic tool calling, SSE streaming, and IP-based rate limiting.
-- **Freelance Web Developer — ICGFG 2026 International Conference, VIT Chennai** *(Dec 2025 – Feb 2026)*: Built and deployed the conference platform for 250+ delegates centralizing registration, submissions, schedules, and speaker workflows.
-- **AI/ML Research Intern — Vellore Institute of Technology** *(Summer 2025)*: Fine-tuned BERT on ~180,000 Reddit posts (96.56% validation accuracy across 7 categories) and deployed a Gemini–BERT analytics platform on Streamlit.
+- **Software Engineering Intern — Aabonsmit Alloys** *(Jun 2026 – Aug 2026)* · [View My Work](https://aabonsmit.vercel.app/)
+  Modernized a B2B platform serving 1,000+ monthly users and engineered *Atlas* for AI-driven industrial workflows with dynamic tool calling, SSE streaming, and IP-based rate limiting.
+- **Freelance Web Developer — ICGFG 2026 International Conference, VIT Chennai** *(Dec 2025 – Feb 2026)* · [View My Work](https://pragadeesh-13.github.io/vit-conference/)
+  Built and deployed the conference platform for 250+ delegates centralizing registration, submissions, schedules, and speaker workflows.
+- **AI/ML Research Intern — Vellore Institute of Technology** *(Summer 2025)* · [Model](https://huggingface.co/Elite13/bert-finetuned-mental-health) · [Live Demo](https://huggingface.co/spaces/Elite13/mental-health)
+  Fine-tuned BERT on ~180,000 Reddit posts (96.56% validation accuracy across 7 categories) and deployed a Gemini–BERT analytics platform on Streamlit.
 
 ---
 
