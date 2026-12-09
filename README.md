@@ -16,7 +16,7 @@ I build production **agentic AI systems**, **human-in-the-loop workflows**, and 
 
 | Project | Overview | Links |
 | --- | --- | --- |
-| [**Troy**](https://github.com/Pragadeesh-13/Troy) | AI CRM customer support agent & operator desk integrating **50 MCP tools across 10 categories** with native token/SSE streaming, human-in-the-loop approval checkpoints, and specialist takeover. Reduced turn latency by **31.4%** and improved routing accuracy from **36% to 92%**. | [GitHub](https://github.com/Pragadeesh-13/Troy) · [Demo](https://github.com/Pragadeesh-13/Troy/blob/master/docs/media/troy-full-execution.mp4) |
+| [**Troy**](https://github.com/Pragadeesh-13/Troy) | AI CRM customer support agent & operator desk integrating **50 MCP tools across 10 domains** with native Vertex/SSE streaming, human-in-the-loop approvals, and specialist takeover. Evaluated across **23 live E2E scenarios** (4 passes, 179 screenshots), improving mean diagnosis score from **7.61/10 to 9.00/10** with **23/23** scenarios meeting target. | [GitHub](https://github.com/Pragadeesh-13/Troy) · [Demo](https://github.com/Pragadeesh-13/Troy/blob/master/docs/media/troy-full-execution.mp4) · [Evals](https://github.com/Pragadeesh-13/Troy/blob/master/evals/evals.md) |
 | [**Agentic Council**](https://github.com/Pragadeesh-13/Agentic-Council) | Asynchronous multi-agent federal policy deliberation simulator orchestrating **10 AI delegates across 5 debate rounds** with SSE streaming, interactive Leaflet economic maps, and **625 automated tests**. | [GitHub](https://github.com/Pragadeesh-13/Agentic-Council) · [Live App](https://agentic-council.onrender.com) · [Demo](https://www.youtube.com/watch?v=eq6kSK9gmZo) |
 
 ---
