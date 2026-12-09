@@ -8,6 +8,7 @@ I build production **agentic AI systems**, **human-in-the-loop workflows**, and 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pragadeesh_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pragadeesh-kumar-dev/)
 [![Email](https://img.shields.io/badge/Email-tpragadeeshkumar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tpragadeeshkumar@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Pragadeesh--13-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pragadeesh-13)
+[![LeetCode](https://img.shields.io/badge/LeetCode-tpragadeeshkumar-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/tpragadeeshkumar/)
 
 ---
 
