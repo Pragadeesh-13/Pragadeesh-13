@@ -2,7 +2,7 @@
 
 **AI Systems & Full-Stack Software Engineer** · Integrated M.Tech in Software Engineering @ **VIT Chennai**
 
-I build production **agentic AI systems**, **human-in-the-loop workflows**, and **full-stack web platforms** — from multi-agent orchestration and MCP tool integration to real-time SSE streaming interfaces.
+I build production **agentic AI systems**, **multi-agent architectures**, and **full-stack software** — from LangGraph orchestration, MCP tool routing, and hybrid RAG to human-in-the-loop governance and LLM evaluation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://pragadeesh-13.github.io/my-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pragadeesh-kumar-dev/)
@@ -16,39 +16,39 @@ I build production **agentic AI systems**, **human-in-the-loop workflows**, and 
 
 | Project | Overview | Links |
 | --- | --- | --- |
-| [**Troy**](https://github.com/Pragadeesh-13/Troy) | Production-style AI CRM support agent (**Gemini 3.5 Flash**) & operator desk with **50 MCP tools across 10 domains**, **Gemini Decisions** pre-routing to classify categories & intent (loading only the required top-K tools to prevent hallucinations and prompt injection), **LangGraph HITL approval checkpoints**, live specialist takeover/handoff, and PostgreSQL/Docker persistence. Evaluated end-to-end with a **GPT-6.2 LLM-as-a-judge** and **human exploratory judgement** to catch and fix edge cases across **23 live scenarios** (4 passes, **179 browser screenshots**), improving mean diagnosis from **7.61/10 → 9.00/10** (**23/23** passing), backed by **93 automated tests** (69 backend, 17 frontend, 7 PostgreSQL). | [GitHub](https://github.com/Pragadeesh-13/Troy) · [Demo](https://github.com/Pragadeesh-13/Troy/blob/master/docs/media/troy-full-execution.mp4) · [Evals](https://github.com/Pragadeesh-13/Troy/blob/master/evals/evals.md) |
-| [**Agentic Council**](https://github.com/Pragadeesh-13/Agentic-Council) | Asynchronous multi-agent federal policy deliberation simulator orchestrating **10 AI delegates across 5 debate rounds** with SSE streaming, interactive Leaflet economic maps, and **625 automated tests**. | [GitHub](https://github.com/Pragadeesh-13/Agentic-Council) · [Live App](https://agentic-council.onrender.com) · [Demo](https://www.youtube.com/watch?v=eq6kSK9gmZo) |
+| [**Troy**](https://github.com/Pragadeesh-13/Troy) | Stateful multi-domain CRM support agent built with **Python, LangGraph, MCP, FastAPI, and PostgreSQL** over a **50-tool MCP catalog** with **dynamic top-K tool loading**, persistent conversation memory, and scoped customer data isolation. Features **checkpointed human-in-the-loop governance** and RBAC so high-risk financial, security, and account actions pause for operator approval, live takeover, and **persistent audit logging**. Evaluated with a **GPT-6.2 judge** and human review using intent-based pre-routing, curbing hallucination and lifting diagnosis quality by **20% over the base model**. | [GitHub](https://github.com/Pragadeesh-13/Troy) · [Demo](https://github.com/Pragadeesh-13/Troy/blob/master/docs/media/troy-full-execution.mp4) · [Evals](https://github.com/Pragadeesh-13/Troy/blob/master/evals/evals.md) |
+| [**Agentic Council**](https://github.com/Pragadeesh-13/Agentic-Council) | **LangGraph supervisor–subgraph deliberation engine** built with **Python, LangGraph, FastAPI, and ChromaDB**, where a moderator directs debate phases via native tool calls, dispatching isolated state personas in parallel with bounded concurrency and phase gates. Powered by a **hybrid RAG knowledge layer** over structured state dossiers (dense embeddings + TF-IDF lexical fallback) and **closed-world and policy-depth eval harnesses** lifting deliberation quality by **~36% over baseline** on local models, backed by a **provider-agnostic LLM layer** with encrypted per-session credential isolation. | [GitHub](https://github.com/Pragadeesh-13/Agentic-Council) · [Live App](https://agentic-council.onrender.com) · [Demo](https://www.youtube.com/watch?v=eq6kSK9gmZo) |
 
 ---
 
 ### Experience Highlights
 
 - **Software Engineering Intern — Aabonsmit Alloys** *(Jun 2026 – Aug 2026)* · [View My Work](https://aabonsmit.vercel.app/)
-  Modernized a B2B platform serving 1,000+ monthly users and engineered *Atlas* for AI-driven industrial workflows with dynamic tool calling, SSE streaming, and IP-based rate limiting.
+  Re-architected a legacy static website into a **full-stack B2B industrial platform** with a serverless API layer, six product catalogs, and an automated RFQ pipeline. Built *Atlas*, a domain-specialized AI agent backed by a **RAG knowledge base** for industrial wear diagnosis, grounded product recommendations, and structured lead capture, with dynamic tool calling, grounded context retrieval, server-side validation, and IP-based rate limiting.
 - **Freelance Web Developer — ICGFG 2026 International Conference, VIT Chennai** *(Dec 2025 – Feb 2026)* · [View My Work](https://pragadeesh-13.github.io/vit-conference/)
-  Built and deployed the conference platform for 250+ delegates centralizing registration, submissions, schedules, and speaker workflows.
-- **AI/ML Research Intern — Vellore Institute of Technology** *(Summer 2025)* · [Model](https://huggingface.co/Elite13/bert-finetuned-mental-health) · [Live Demo](https://huggingface.co/spaces/Elite13/mental-health)
-  Fine-tuned BERT on ~180,000 Reddit posts (96.56% validation accuracy across 7 categories) and deployed a Gemini–BERT analytics platform on Streamlit.
+  Built and shipped the official international conference web portal as the sole developer, supporting **250+ participants** from India and abroad across **200+ research papers** by centralizing registration, submission workflows, schedules, and speaker directories.
 
 ---
 
 ### Languages
 
-[![Languages](https://skillicons.dev/icons?i=py,java,c,cpp,js,ts,html,css)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,js,java,c,cpp,html,css)](https://skillicons.dev)
 
-### Frameworks & Libraries
+### AI Engineering & Backend
 
-[![Frameworks](https://skillicons.dev/icons?i=nextjs,react,nodejs,fastapi,vite,tailwind)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=fastapi,nodejs)](https://skillicons.dev)
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-
-### Cloud, Data & Tools
-
-[![Cloud and Tools](https://skillicons.dev/icons?i=postgres,docker,git,github,vercel,postman)](https://skillicons.dev)
-
 ![MCP](https://img.shields.io/badge/MCP-4A154B?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-1D4ED8?style=for-the-badge)
+
+### Data, Infra & Tools
+
+[![Data and Tools](https://skillicons.dev/icons?i=postgres,docker,git,github,vercel,postman)](https://skillicons.dev)
+
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![HF Spaces](https://img.shields.io/badge/HF_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
+![LM Studio](https://img.shields.io/badge/LM_Studio-18181B?style=for-the-badge)
