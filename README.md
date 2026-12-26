@@ -2,7 +2,7 @@
 
 **AI Systems & Full-Stack Software Engineer** · Integrated M.Tech in Software Engineering @ **VIT Chennai**
 
-I build production **agentic AI systems**, **multi-agent architectures**, and **full-stack software** — from LangGraph orchestration, MCP tool routing, and hybrid RAG to human-in-the-loop governance and LLM evaluation.
+I build production **agentic AI systems**, **multi-agent orchestration**, and **developer infrastructure** — from deterministic LangGraph control planes, Docker sandboxes, and MCP tool routing to human-in-the-loop governance and LLM evaluation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://pragadeesh-13.github.io/my-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pragadeesh-kumar-dev/)
@@ -16,6 +16,7 @@ I build production **agentic AI systems**, **multi-agent architectures**, and **
 
 | Project | Overview | Links |
 | --- | --- | --- |
+| [**Machina**](https://github.com/Pragadeesh-13/Machina) | Local-first **Agile Software Factory** control plane built with **Python, LangGraph, PostgreSQL, Docker, Git worktrees, FastMCP, Textual, and Playwright**. Runs deterministic multi-agent sprints across isolated per-task Git worktrees using a continuous `FIRST_COMPLETED` parallel DAG pool, **adversarial hidden holdout tests** inside `network=none` Docker sandboxes (zero self-grading), **Beyonder** permission-aware failure triage & automated anti-slop refactoring, **Fast Mode** & read-only **Ask Mode**, and assertion-backed `1280×720` Playwright PR demo videos — dogfooded to build and merge PRs into itself (**257+ tests**). | [GitHub](https://github.com/Pragadeesh-13/Machina) · [Demo](https://github.com/Pragadeesh-13/Machina#demo--interactive-tui-walkthrough) · [Architecture](https://github.com/Pragadeesh-13/Machina#system-architecture) |
 | [**Troy**](https://github.com/Pragadeesh-13/Troy) | Stateful multi-domain CRM support agent built with **Python, LangGraph, MCP, FastAPI, and PostgreSQL** over a **50-tool MCP catalog** with **dynamic top-K tool loading**, persistent conversation memory, and scoped customer data isolation. Features **checkpointed human-in-the-loop governance** and RBAC so high-risk financial, security, and account actions pause for operator approval, live takeover, and **persistent audit logging**. Evaluated with a **GPT-6.2 judge** and human review using intent-based pre-routing, curbing hallucination and lifting diagnosis quality by **20% over the base model**. | [GitHub](https://github.com/Pragadeesh-13/Troy) · [Live App](https://troy-cra.onrender.com/demo) · [Demo](https://github.com/Pragadeesh-13/Troy/blob/master/docs/media/troy-full-execution.mp4) · [Evals](https://github.com/Pragadeesh-13/Troy/blob/master/evals/evals.md) |
 | [**Agentic Council**](https://github.com/Pragadeesh-13/Agentic-Council) | **LangGraph supervisor–subgraph deliberation engine** built with **Python, LangGraph, FastAPI, and ChromaDB**, where a moderator directs debate phases via native tool calls, dispatching isolated state personas in parallel with bounded concurrency and phase gates. Powered by a **hybrid RAG knowledge layer** over structured state dossiers (dense embeddings + TF-IDF lexical fallback) and **closed-world and policy-depth eval harnesses** lifting deliberation quality by **~36% over baseline** on local models, backed by a **provider-agnostic LLM layer** with encrypted per-session credential isolation. | [GitHub](https://github.com/Pragadeesh-13/Agentic-Council) · [Live App](https://agentic-council.onrender.com) · [Demo](https://www.youtube.com/watch?v=eq6kSK9gmZo) |
 
@@ -49,6 +50,7 @@ I build production **agentic AI systems**, **multi-agent architectures**, and **
 [![Data and Tools](https://skillicons.dev/icons?i=postgres,docker,git,github,vercel,postman)](https://skillicons.dev)
 
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
 ![LM Studio](https://img.shields.io/badge/LM_Studio-18181B?style=for-the-badge)
