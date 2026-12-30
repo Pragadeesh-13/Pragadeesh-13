@@ -49,24 +49,34 @@ I build production **agentic AI systems**, **multi-agent orchestration**, and **
 
 ### Languages
 
-[![Languages](https://skillicons.dev/icons?i=py,js,java,c,cpp,html,css)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,js,java,html,css)](https://skillicons.dev)
 
-### AI Engineering & Backend
+### AI Engineering
 
-[![Backend](https://skillicons.dev/icons?i=fastapi,nodejs)](https://skillicons.dev)
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-111827?style=for-the-badge)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-374151?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-4A154B?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+![Tool Routing](https://img.shields.io/badge/Tool_Routing-0369A1?style=for-the-badge)
 ![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-1D4ED8?style=for-the-badge)
 
-### Data, Infra & Tools
+### Backend & Frameworks
 
-[![Data and Tools](https://skillicons.dev/icons?i=postgres,docker,git,github,vercel,postman)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=fastapi)](https://skillicons.dev)
 
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+### Data & Infra
+
+[![Data and Infra](https://skillicons.dev/icons?i=postgres,docker,git,vercel)](https://skillicons.dev)
+
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+### Tools
+
+![T3 Code](https://img.shields.io/badge/T3_Code-111827?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white)
 ![LM Studio](https://img.shields.io/badge/LM_Studio-18181B?style=for-the-badge)
